@@ -1,0 +1,181 @@
+{
+  "$description": "System tokens (dark): semantic color roles. Components reference these.",
+  "color": {
+    "primary": {
+      "$type": "color",
+      "$value": "{ref.color.primary.80}"
+    },
+    "on-primary": {
+      "$type": "color",
+      "$value": "{ref.color.primary.20}"
+    },
+    "primary-container": {
+      "$type": "color",
+      "$value": "{ref.color.primary.30}"
+    },
+    "on-primary-container": {
+      "$type": "color",
+      "$value": "{ref.color.primary.90}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{ref.color.secondary.80}"
+    },
+    "on-secondary": {
+      "$type": "color",
+      "$value": "{ref.color.secondary.20}"
+    },
+    "secondary-container": {
+      "$type": "color",
+      "$value": "{ref.color.secondary.30}"
+    },
+    "on-secondary-container": {
+      "$type": "color",
+      "$value": "{ref.color.secondary.90}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{ref.color.tertiary.80}"
+    },
+    "on-tertiary": {
+      "$type": "color",
+      "$value": "{ref.color.tertiary.20}"
+    },
+    "tertiary-container": {
+      "$type": "color",
+      "$value": "{ref.color.tertiary.30}"
+    },
+    "on-tertiary-container": {
+      "$type": "color",
+      "$value": "{ref.color.tertiary.90}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{ref.color.error.80}"
+    },
+    "on-error": {
+      "$type": "color",
+      "$value": "{ref.color.error.20}"
+    },
+    "error-container": {
+      "$type": "color",
+      "$value": "{ref.color.error.30}"
+    },
+    "on-error-container": {
+      "$type": "color",
+      "$value": "{ref.color.error.90}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{ref.color.success.80}"
+    },
+    "on-success": {
+      "$type": "color",
+      "$value": "{ref.color.success.20}"
+    },
+    "success-container": {
+      "$type": "color",
+      "$value": "{ref.color.success.30}"
+    },
+    "on-success-container": {
+      "$type": "color",
+      "$value": "{ref.color.success.90}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{ref.color.warning.80}"
+    },
+    "on-warning": {
+      "$type": "color",
+      "$value": "{ref.color.warning.20}"
+    },
+    "warning-container": {
+      "$type": "color",
+      "$value": "{ref.color.warning.30}"
+    },
+    "on-warning-container": {
+      "$type": "color",
+      "$value": "{ref.color.warning.90}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.6}"
+    },
+    "on-background": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.90}"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.6}"
+    },
+    "on-surface": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.90}"
+    },
+    "surface-variant": {
+      "$type": "color",
+      "$value": "{ref.color.neutral-variant.30}"
+    },
+    "on-surface-variant": {
+      "$type": "color",
+      "$value": "{ref.color.neutral-variant.80}"
+    },
+    "surface-dim": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.6}"
+    },
+    "surface-bright": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.24}"
+    },
+    "surface-container-lowest": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.4}"
+    },
+    "surface-container-low": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.10}"
+    },
+    "surface-container": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.12}"
+    },
+    "surface-container-high": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.17}"
+    },
+    "surface-container-highest": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.22}"
+    },
+    "outline": {
+      "$type": "color",
+      "$value": "{ref.color.neutral-variant.60}"
+    },
+    "outline-variant": {
+      "$type": "color",
+      "$value": "{ref.color.neutral-variant.30}"
+    },
+    "inverse-surface": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.90}"
+    },
+    "inverse-on-surface": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.20}"
+    },
+    "inverse-primary": {
+      "$type": "color",
+      "$value": "{ref.color.primary.40}"
+    },
+    "scrim": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.0}"
+    },
+    "shadow": {
+      "$type": "color",
+      "$value": "{ref.color.neutral.0}"
+    }
+  }
+}

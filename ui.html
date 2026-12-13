@@ -1,0 +1,34 @@
+<style>
+  body { font: 12px/1.45 Inter, system-ui, sans-serif; margin: 0; padding: 16px; color: var(--figma-color-text, #222); }
+  h1 { font-size: 13px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: var(--figma-color-text-secondary, #666); }
+  input[type=file] { width: 100%; margin-bottom: 8px; }
+  button { width: 100%; padding: 8px; border: 0; border-radius: 6px; background: #0d99ff; color: #fff; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  #log { margin-top: 12px; max-height: 230px; overflow: auto; }
+  .ok { color: #1a9d55; } .warn { color: #c77700; } .error { color: #d92d20; }
+</style>
+<h1>Token Importer</h1>
+<p>Select reference.json, system.light.json, system.dark.json and layout.json together.</p>
+<input id="f" type="file" accept=".json" multiple />
+<button id="go" disabled>Import into this file</button>
+<div id="log"></div>
+<script>
+  const f = document.getElementById("f"), go = document.getElementById("go"), logEl = document.getElementById("log");
+  f.onchange = () => (go.disabled = !f.files.length);
+  const add = (t, k) => { const d = document.createElement("div"); d.textContent = t; d.className = k || ""; logEl.appendChild(d); };
+  go.onclick = async () => {
+    go.disabled = true; logEl.innerHTML = "";
+    const files = [];
+    for (const file of f.files) {
+      try { files.push({ name: file.name, json: JSON.parse(await file.text()) }); }
+      catch (e) { add("'" + file.name + "' is not valid JSON.", "error"); }
+    }
+    parent.postMessage({ pluginMessage: { type: "import", files } }, "*");
+  };
+  onmessage = (e) => {
+    const m = e.data.pluginMessage;
+    if (m.type === "log") add(m.text, m.kind);
+    if (m.type === "done") go.disabled = false;
+  };
+</script>

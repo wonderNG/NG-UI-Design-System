@@ -1,0 +1,12 @@
+{
+  "name": "design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual design system foundation: design tokens (W3C DTCG JSON) based on Material 3, plus a Figma importer plugin.",
+  "scripts": {
+    "tokens": "node scripts/generate-tokens.cjs"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "0.3.0"
+  }
+}
