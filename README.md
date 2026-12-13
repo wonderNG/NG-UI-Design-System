@@ -8,6 +8,8 @@ Atomic Design: atoms and molecules are built only from the tokens below.
 | Path | What it is |
 |---|---|
 | `tokens/` | Design tokens in W3C DTCG JSON. The single source of truth. |
+| `docs/components/` | One spec per component (anatomy, props, states, token mapping). |
+| `AGENTS.md` | Rules for any AI building UI with this system. `CLAUDE.md` points to it. |
 | `scripts/generate-tokens.cjs` | Generates `tokens/` from a seed color. `npm install && npm run tokens` |
 | `figma-plugin/` | Development plugin that imports `tokens/` into Figma as variables and text styles. |
 
