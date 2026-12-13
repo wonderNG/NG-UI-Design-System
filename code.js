@@ -179,8 +179,10 @@ async function importLayout(json) {
     const name = t.path.join("/");
     const isString = t.type === "fontFamily";
     const value = isString ? t.value : toNumber(t.value);
+    // Figma reads opacity variables as percentages (0–100); the tokens stay 0–1 for code.
+    const figmaValue = !isString && name.split("/")[0] === "state" ? Math.round(value * 10000) / 100 : value;
     const v = upsert(col, map, name, isString ? "STRING" : "FLOAT");
-    v.setValueForMode(modeId, value);
+    v.setValueForMode(modeId, figmaValue);
     const scopes = scopesFor(name);
     if (scopes) { try { v.scopes = scopes; } catch (e) { /* ignore */ } }
     raw.set(name, value);
